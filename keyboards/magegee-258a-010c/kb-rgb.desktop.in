@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Colores del teclado
+Comment=Cambia el color y el efecto de la luz del teclado
+Exec=/usr/bin/python3 @HERE@/kb_rgb_gui.py
+Icon=input-keyboard
+Terminal=false
+Categories=Settings;HardwareSettings;

@@ -1,0 +1,12 @@
+[Unit]
+Description=Color RGB del teclado BY Tech / MageGee (SinoWealth 258a:010c)
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 @HERE@/kb_rgb.py daemon
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=default.target
