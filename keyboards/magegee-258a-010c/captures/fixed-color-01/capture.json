@@ -1,0 +1,44 @@
+{
+  "device": {
+    "sysfs": "/sys/bus/usb/devices/3-4",
+    "vid": "258a",
+    "pid": "010c",
+    "manufacturer": "BY Tech",
+    "product": "Gaming Keyboard",
+    "busnum": 3,
+    "devnum": 5
+  },
+  "usbmon": "/sys/kernel/debug/usb/usbmon/3u",
+  "input_devices": [
+    {
+      "node": "/dev/input/event17",
+      "name": "BY Tech Gaming Keyboard",
+      "phys": "usb-0000:00:14.0-4/input0"
+    },
+    {
+      "node": "/dev/input/event18",
+      "name": "BY Tech Gaming Keyboard System Control",
+      "phys": "usb-0000:00:14.0-4/input1"
+    },
+    {
+      "node": "/dev/input/event19",
+      "name": "BY Tech Gaming Keyboard Consumer Control",
+      "phys": "usb-0000:00:14.0-4/input1"
+    },
+    {
+      "node": "/dev/input/event20",
+      "name": "BY Tech Gaming Keyboard",
+      "phys": "usb-0000:00:14.0-4/input1"
+    },
+    {
+      "node": "/dev/input/event21",
+      "name": "BY Tech Gaming Keyboard Mouse",
+      "phys": "usb-0000:00:14.0-4/input1"
+    }
+  ],
+  "seconds": 6.0,
+  "started_at": 1798805728.3809273,
+  "usbmon_lines_read": 2529,
+  "usbmon_lines_saved": 363,
+  "evdev_events": 0
+}

@@ -111,6 +111,14 @@ En `descriptors/` guardé:
 - `hidraw3-uevent.txt`
 - `input-event7-uevent.txt`
 
+## Capturas y tramas
+
+- `captures/fixed-color-01/`: captura real de usbmon de 6 segundos con el
+  color fijo `#00aaff` al 90 %. En `captures/README.md` está la evidencia del
+  setup, de la cabecera y de los límites.
+- `frames/`: tramas de ejemplo de 520 bytes de 7 colores y `frames.json` con
+  sus hashes y primeros bytes.
+
 ## Dependencias
 
 - Python 3. El CLI y el daemon usan solo la biblioteca estándar.

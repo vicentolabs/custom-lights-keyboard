@@ -1,0 +1,98 @@
+{
+  "report_len": 520,
+  "header_hex": "0608000001007a01",
+  "led_slots": 170,
+  "frames": [
+    {
+      "name": "red",
+      "color": "#ff0000",
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "file": "red.bin",
+      "bytes": 520,
+      "sha256": "d273c265070edefe685f7398d115c657b9b9f84e5dbf70abefa70e9fdd67325a",
+      "first16_hex": "0608000001007a01ff0000ff0000ff00"
+    },
+    {
+      "name": "green",
+      "color": "#00ff00",
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "file": "green.bin",
+      "bytes": 520,
+      "sha256": "35289c83bae9a4d21e490d3cbedf75d75071105a46328fa74e427ee96f57265d",
+      "first16_hex": "0608000001007a0100ff0000ff0000ff"
+    },
+    {
+      "name": "blue",
+      "color": "#0000ff",
+      "rgb": [
+        0,
+        0,
+        255
+      ],
+      "file": "blue.bin",
+      "bytes": 520,
+      "sha256": "145151f2147a52ee0e332dabbf50b6b186bff9c12c0ea4aa1fb08048f8b43b11",
+      "first16_hex": "0608000001007a010000ff0000ff0000"
+    },
+    {
+      "name": "white",
+      "color": "#ffffff",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "file": "white.bin",
+      "bytes": 520,
+      "sha256": "fdd8537a55f985141bc6e04469455747bfbdf7441ed2ac2b08de1691ce1b5721",
+      "first16_hex": "0608000001007a01ffffffffffffffff"
+    },
+    {
+      "name": "yellow",
+      "color": "#ffff00",
+      "rgb": [
+        255,
+        255,
+        0
+      ],
+      "file": "yellow.bin",
+      "bytes": 520,
+      "sha256": "153525c07c46eb65bc9a44400e57e92edb63ac14658f3bc53f97d2a4ed1c98f7",
+      "first16_hex": "0608000001007a01ffff00ffff00ffff"
+    },
+    {
+      "name": "cyan",
+      "color": "#00ffff",
+      "rgb": [
+        0,
+        255,
+        255
+      ],
+      "file": "cyan.bin",
+      "bytes": 520,
+      "sha256": "0ea6053d7498253b60b62b4b4c905dd58310a6c50b2860cca0ed2b7b7267e7b7",
+      "first16_hex": "0608000001007a0100ffff00ffff00ff"
+    },
+    {
+      "name": "orange",
+      "color": "#ff8000",
+      "rgb": [
+        255,
+        128,
+        0
+      ],
+      "file": "orange.bin",
+      "bytes": 520,
+      "sha256": "90a6128281b46df9d9b169785a0a2521e0032c66548d2e8b6c101d8aae4ef519",
+      "first16_hex": "0608000001007a01ff8000ff8000ff80"
+    }
+  ]
+}

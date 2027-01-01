@@ -15,6 +15,12 @@ mismo modelo lo pueda usar.
   con la herramienta, la ventana, el servicio y la documentación del hardware.
 - Los descriptores HID que saqué de mi teclado están en
   `keyboards/magegee-258a-010c/descriptors/`.
+- La captura real de usbmon, las tramas de ejemplo y la evidencia del
+  protocolo están en `keyboards/magegee-258a-010c/captures/` y
+  `keyboards/magegee-258a-010c/frames/`.
+- [`newskill/`](newskill/): el traspaso para replicar estos efectos en mi
+  teclado Newskill. Tiene el prompt para el otro agente, las instrucciones,
+  las herramientas de captura USB y la referencia del MageGee.
 
 ## Lo que funciona en mi teclado
 
@@ -54,6 +60,13 @@ sh install.sh
 ```
 
 Luego se abre **Colores del teclado** en el menú, o se usa por consola.
+
+## Newskill
+
+En [`newskill/PROMPT.md`](newskill/PROMPT.md) está el texto que se le pasa al
+agente que va a montar el Newskill, y en
+[`newskill/HANDOFF.md`](newskill/HANDOFF.md) el encargo completo. El Newskill
+todavía no está conectado: no hay datos de su hardware ni de su protocolo.
 
 ## Aviso
 
